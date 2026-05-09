@@ -22,7 +22,7 @@ Operations-focused software developer optimizing mission-critical systems. I bri
 
 - [**Palantir EMS Dashboard**](https://github.com/westonmbenner-tech/palantir-ems-dashboard) – Enterprise management system for operational workflows
 - [**AbilityPath AI Receptionist**](https://github.com/westonmbenner-tech/abilitypath-ai-receptionist) – AI-powered accessibility platform
-- [**Psych 60N Course Website**](https://github.com/westonmbenner-tech/psych-60n-website) – Stanford course platform
+- [**Psych 60N Course Website**](https://github.com/westonmbenner-tech/psych-60n-website) – Stanford course platform used by hundreds of students
 
 ---
 
